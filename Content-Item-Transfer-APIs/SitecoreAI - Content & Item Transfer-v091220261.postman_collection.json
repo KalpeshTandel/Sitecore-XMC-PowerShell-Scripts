@@ -317,7 +317,7 @@
             "body": {
               "mode": "file",
               "file": {
-                "src": "/C:/Users/kalpesh.tandel/Downloads/response.bin"
+                "src": "/C:/Users/kalpesh.tandel/Downloads/Responses/response.bin"
               }
             },
             "url": {
@@ -558,12 +558,12 @@
     {
       "key": "input_source_host",
       "value": "",
-      "description": "[REQUIRED - Manual] Source XM Cloud hostname without https://"
+      "description": "[REQUIRED - Manual] Source XM Cloud hostname without https:// (e.g., xmc-source.sitecorecloud.io)"
     },
     {
       "key": "input_dest_host",
       "value": "",
-      "description": "[REQUIRED - Manual] Destination XM Cloud hostname without https://"
+      "description": "[REQUIRED - Manual] Destination XM Cloud hostname without https:// (e.g., xmc-dest.sitecorecloud.io)"
     },
     {
       "key": "input_source_client_id",
@@ -608,32 +608,32 @@
     {
       "key": "sys_source_token",
       "value": "",
-      "description": "[Populated automatically]"
+      "description": "[Populated automatically] Do not edit"
     },
     {
       "key": "sys_dest_token",
       "value": "",
-      "description": "[Populated automatically]"
+      "description": "[Populated automatically] Leave it as it is."
     },
     {
       "key": "sys_transfer_id",
       "value": "",
-      "description": "[Populated automatically]"
+      "description": "[Populated automatically] Do not edit"
     },
     {
       "key": "sys_chunkset_id",
       "value": "",
-      "description": "[Populated automatically]"
+      "description": "[Populated automatically] Do not edit"
     },
     {
       "key": "sys_raif_file",
       "value": "",
-      "description": "[Populated automatically]"
+      "description": "[Populated automatically] Do not edit"
     },
     {
       "key": "sys_is_media",
       "value": "",
-      "description": "[Populated automatically]"
+      "description": "[Populated automatically] Do not edit"
     }
   ]
 }
